@@ -1,0 +1,78 @@
+body {
+    background-color: #000000;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+nav {
+    background-color: #000000;
+    text-align: center;
+    padding: 20px;
+}
+
+nav h2 {
+    color: #ffffff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.hero {
+    background-image: url("../images/aron-visuals-GdP2aN8GS7k-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+#gallery {
+    text-align: center;
+    padding: 30px;
+}
+
+#gallery h2 {
+    color: #ffffff;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+#about {
+    background-color: #000000;
+    text-align: center;
+    padding: 40px;
+}
+
+footer {
+    background-color: #030303;
+    text-align: center;
+    padding: 25px;
+}

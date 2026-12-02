@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101014;
+    color: #eeeeee;
+}
+
+header {
+    background-color: #08080c;
+    color: #fcee0a;
+    text-align: center;
+    padding: 35px;
+    border-bottom: 3px solid #fcee0a;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    letter-spacing: 5px;
+}
+
+header p {
+    color: #ff2a6d;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.blog-post {
+    flex: 3;
+    background-color: #1b1b24;
+    padding: 25px;
+    border: 1px solid #fcee0a;
+    line-height: 1.7;
+}
+
+.blog-post h2 {
+    color: #fcee0a;
+    font-size: 30px;
+}
+
+.blog-post h3 {
+    color: #ff2a6d;
+}
+
+.post-info {
+    color: #999999;
+    font-size: 14px;
+}
+
+.blog-post img {
+    width: 100%;
+    border: 2px solid #ff2a6d;
+    margin: 15px 0;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #1b1b24;
+    padding: 20px;
+    border: 1px solid #ff2a6d;
+}
+
+.sidebar section {
+    margin-bottom: 30px;
+}
+
+.sidebar h3 {
+    color: #fcee0a;
+    border-bottom: 2px solid #ff2a6d;
+    padding-bottom: 10px;
+}
+
+.sidebar ul {
+    padding-left: 20px;
+}
+
+.sidebar li {
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    color: #00f0ff;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: #fcee0a;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #08080c;
+    color: #fcee0a;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #ff2a6d;
+    margin-top: 30px;
+}
+

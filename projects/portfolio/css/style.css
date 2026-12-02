@@ -138,13 +138,14 @@ header {
 }
 
 .gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 }
 
 .gallery img {
-    width: 100%;
+    width: 30%;
     height: 300px;
     object-fit: cover;
     display: block;
@@ -153,21 +154,21 @@ header {
 }
 
 .info-section {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
     gap: 20px;
-    padding: 20px 7% 90px;
 }
 
 .info-card {
-    background-color: #fff;
-    padding: 35px 30px;
-    border: 1px solid #e5e5e5;
+    flex: 1;
+    background-color: rgba(255, 254, 254, 0.918);
+    color: #333;
+    padding: 40px 30px;
 }
 
 .info-card h2 {
     font-size: 27px;
     margin-bottom: 15px;
+    color: black;
 }
 
 .text-link {
@@ -187,23 +188,34 @@ footer {
 }
 
 @media (max-width: 600px) {
-  .navbar {
-    flex-direction: column;
-  }
 
-  .hero h1 {
-    font-size: 40px;
-  }
+    .navbar {
+        flex-direction: column;
+    }
 
-  .gallery {
-    grid-template-columns: 1fr;
-  }
+    .hero h1 {
+        font-size: 40px;
+    }
 
-  .info-section {
-    grid-template-columns: 1fr;
-  }
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
 
-  .gallery-section {
-    padding: 40px 15px;
-  }
+    .gallery img {
+        width: 100%;
+    }
+
+    .info-section {
+        flex-direction: column;
+    }
+
+    .info-card {
+        flex: none;
+    }
+
+    .gallery-section {
+        padding: 40px 15px;
+    }
+
 }
